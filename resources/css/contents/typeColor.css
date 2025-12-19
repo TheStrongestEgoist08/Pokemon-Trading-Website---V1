@@ -1,0 +1,174 @@
+/* Type colors */
+
+:root {
+    --type-normal: #A8A77A;
+    --type-fire: #EE8130;
+    --type-water: #6390F0;
+    --type-electric: #F7D02C;
+    --type-grass: #7AC74C;
+    --type-ice: #96D9D6;
+    --type-fighting: #C22E28;
+    --type-poison: #A33EA1;
+    --type-ground: #E2BF65;
+    --type-flying: #A98FF3;
+    --type-psychic: #F95587;
+    --type-bug: #A6B91A;
+    --type-rock: #B6A136;
+    --type-ghost: #735797;
+    --type-dragon: #6F35FC;
+    --type-dark: #705746;
+    --type-steel: #B7B7CE;
+    --type-fairy: #D685AD;
+    --type-none: #808080;
+}
+
+/* Type color application */
+.pokemon_card[data-type1="Normal"] { background-color: var(--type-normal); }
+.pokemon_card[data-type1="Fire"] { background-color: var(--type-fire); }
+.pokemon_card[data-type1="Water"] { background-color: var(--type-water); }
+.pokemon_card[data-type1="Electric"] { background-color: var(--type-electric); }
+.pokemon_card[data-type1="Grass"] { background-color: var(--type-grass); }
+.pokemon_card[data-type1="Ice"] { background-color: var(--type-ice); }
+.pokemon_card[data-type1="Fighting"] { background-color: var(--type-fighting); }
+.pokemon_card[data-type1="Poison"] { background-color: var(--type-poison); }
+.pokemon_card[data-type1="Ground"] { background-color: var(--type-ground); }
+.pokemon_card[data-type1="Flying"] { background-color: var(--type-flying); }
+.pokemon_card[data-type1="Psychic"] { background-color: var(--type-psychic); }
+.pokemon_card[data-type1="Bug"] { background-color: var(--type-bug); }
+.pokemon_card[data-type1="Rock"] { background-color: var(--type-rock); }
+.pokemon_card[data-type1="Ghost"] { background-color: var(--type-ghost); }
+.pokemon_card[data-type1="Dragon"] { background-color: var(--type-dragon); }
+.pokemon_card[data-type1="Dark"] { background-color: var(--type-dark); }
+.pokemon_card[data-type1="Steel"] { background-color: var(--type-steel); }
+.pokemon_card[data-type1="Fairy"] { background-color: var(--type-fairy); }
+
+/* Secondary type as a box shadow */
+.pokemon_card[data-type2="Normal"] { box-shadow: 0 0 10px var(--type-normal); }
+.pokemon_card[data-type2="Fire"] { box-shadow: 0 0 10px var(--type-fire); }
+.pokemon_card[data-type2="Water"] { box-shadow: 0 0 10px var(--type-water); }
+.pokemon_card[data-type2="Electric"] { box-shadow: 0 0 10px var(--type-electric); }
+.pokemon_card[data-type2="Grass"] { box-shadow: 0 0 10px var(--type-grass); }
+.pokemon_card[data-type2="Ice"] { box-shadow: 0 0 10px var(--type-ice); }
+.pokemon_card[data-type2="Fighting"] { box-shadow: 0 0 10px var(--type-fighting); }
+.pokemon_card[data-type2="Poison"] { box-shadow: 0 0 10px var(--type-poison); }
+.pokemon_card[data-type2="Ground"] { box-shadow: 0 0 10px var(--type-ground); }
+.pokemon_card[data-type2="Flying"] { box-shadow: 0 0 10px var(--type-flying); }
+.pokemon_card[data-type2="Psychic"] { box-shadow: 0 0 10px var(--type-psychic); }
+.pokemon_card[data-type2="Bug"] { box-shadow: 0 0 10px var(--type-bug); }
+.pokemon_card[data-type2="Rock"] { box-shadow: 0 0 10px var(--type-rock); }
+.pokemon_card[data-type2="Ghost"] { box-shadow: 0 0 10px var(--type-ghost); }
+.pokemon_card[data-type2="Dragon"] { box-shadow: 0 0 10px var(--type-dragon); }
+.pokemon_card[data-type2="Dark"] { box-shadow: 0 0 10px var(--type-dark); }
+.pokemon_card[data-type2="Steel"] { box-shadow: 0 0 10px var(--type-steel); }
+.pokemon_card[data-type2="Fairy"] { box-shadow: 0 0 10px var(--type-fairy); }
+
+/* Default shadow for no secondary type */
+.pokemon_card[data-type2="None"] {
+    box-shadow: 0 4px 8px var(--type-none);
+}
+
+/* Type color application */
+.color[data-type="Normal"] { background-color: var(--type-normal); }
+.color[data-type="Fire"] { background-color: var(--type-fire); }
+.color[data-type="Water"] { background-color: var(--type-water); }
+.color[data-type="Electric"] { background-color: var(--type-electric); }
+.color[data-type="Grass"] { background-color: var(--type-grass); }
+.color[data-type="Ice"] { background-color: var(--type-ice); }
+.color[data-type="Fighting"] { background-color: var(--type-fighting); }
+.color[data-type="Poison"] { background-color: var(--type-poison); }
+.color[data-type="Ground"] { background-color: var(--type-ground); }
+.color[data-type="Flying"] { background-color: var(--type-flying); }
+.color[data-type="Psychic"] { background-color: var(--type-psychic); }
+.color[data-type="Bug"] { background-color: var(--type-bug); }
+.color[data-type="Rock"] { background-color: var(--type-rock); }
+.color[data-type="Ghost"] { background-color: var(--type-ghost); }
+.color[data-type="Dragon"] { background-color: var(--type-dragon); }
+.color[data-type="Dark"] { background-color: var(--type-dark); }
+.color[data-type="Steel"] { background-color: var(--type-steel); }
+.color[data-type="Fairy"] { background-color: var(--type-fairy); }
+
+/* Type color application */
+.move[data-type="Normal"] { background-color: var(--type-normal); }
+.move[data-type="Fire"] { background-color: var(--type-fire); }
+.move[data-type="Water"] { background-color: var(--type-water); }
+.move[data-type="Electric"] { background-color: var(--type-electric); }
+.move[data-type="Grass"] { background-color: var(--type-grass); }
+.move[data-type="Ice"] { background-color: var(--type-ice); }
+.move[data-type="Fighting"] { background-color: var(--type-fighting); }
+.move[data-type="Poison"] { background-color: var(--type-poison); }
+.move[data-type="Ground"] { background-color: var(--type-ground); }
+.move[data-type="Flying"] { background-color: var(--type-flying); }
+.move[data-type="Psychic"] { background-color: var(--type-psychic); }
+.move[data-type="Bug"] { background-color: var(--type-bug); }
+.move[data-type="Rock"] { background-color: var(--type-rock); }
+.move[data-type="Ghost"] { background-color: var(--type-ghost); }
+.move[data-type="Dragon"] { background-color: var(--type-dragon); }
+.move[data-type="Dark"] { background-color: var(--type-dark); }
+.move[data-type="Steel"] { background-color: var(--type-steel); }
+.move[data-type="Fairy"] { background-color: var(--type-fairy); }
+
+/* Type color application */
+.ability[data-type="Normal"] { background-color: var(--type-normal); }
+.ability[data-type="Fire"] { background-color: var(--type-fire); }
+.ability[data-type="Water"] { background-color: var(--type-water); }
+.ability[data-type="Electric"] { background-color: var(--type-electric); }
+.ability[data-type="Grass"] { background-color: var(--type-grass); }
+.ability[data-type="Ice"] { background-color: var(--type-ice); }
+.ability[data-type="Fighting"] { background-color: var(--type-fighting); }
+.ability[data-type="Poison"] { background-color: var(--type-poison); }
+.ability[data-type="Ground"] { background-color: var(--type-ground); }
+.ability[data-type="Flying"] { background-color: var(--type-flying); }
+.ability[data-type="Psychic"] { background-color: var(--type-psychic); }
+.ability[data-type="Bug"] { background-color: var(--type-bug); }
+.ability[data-type="Rock"] { background-color: var(--type-rock); }
+.ability[data-type="Ghost"] { background-color: var(--type-ghost); }
+.ability[data-type="Dragon"] { background-color: var(--type-dragon); }
+.ability[data-type="Dark"] { background-color: var(--type-dark); }
+.ability[data-type="Steel"] { background-color: var(--type-steel); }
+.ability[data-type="Fairy"] { background-color: var(--type-fairy); }
+
+/* Type color application */
+.image-container[data-type1="Normal"] { background-color: var(--type-normal); }
+.image-container[data-type1="Fire"] { background-color: var(--type-fire); }
+.image-container[data-type1="Water"] { background-color: var(--type-water); }
+.image-container[data-type1="Electric"] { background-color: var(--type-electric); }
+.image-container[data-type1="Grass"] { background-color: var(--type-grass); }
+.image-container[data-type1="Ice"] { background-color: var(--type-ice); }
+.image-container[data-type1="Fighting"] { background-color: var(--type-fighting); }
+.image-container[data-type1="Poison"] { background-color: var(--type-poison); }
+.image-container[data-type1="Ground"] { background-color: var(--type-ground); }
+.image-container[data-type1="Flying"] { background-color: var(--type-flying); }
+.image-container[data-type1="Psychic"] { background-color: var(--type-psychic); }
+.image-container[data-type1="Bug"] { background-color: var(--type-bug); }
+.image-container[data-type1="Rock"] { background-color: var(--type-rock); }
+.image-container[data-type1="Ghost"] { background-color: var(--type-ghost); }
+.image-container[data-type1="Dragon"] { background-color: var(--type-dragon); }
+.image-container[data-type1="Dark"] { background-color: var(--type-dark); }
+.image-container[data-type1="Steel"] { background-color: var(--type-steel); }
+.image-container[data-type1="Fairy"] { background-color: var(--type-fairy); }
+
+/* Secondary type as a box shadow */
+.image-container[data-type2="Normal"] { box-shadow: 0 0 10px var(--type-normal); }
+.image-container[data-type2="Fire"] { box-shadow: 0 0 10px var(--type-fire); }
+.image-container[data-type2="Water"] { box-shadow: 0 0 10px var(--type-water); }
+.image-container[data-type2="Electric"] { box-shadow: 0 0 10px var(--type-electric); }
+.image-container[data-type2="Grass"] { box-shadow: 0 0 10px var(--type-grass); }
+.image-container[data-type2="Ice"] { box-shadow: 0 0 10px var(--type-ice); }
+.image-container[data-type2="Fighting"] { box-shadow: 0 0 10px var(--type-fighting); }
+.image-container[data-type2="Poison"] { box-shadow: 0 0 10px var(--type-poison); }
+.image-container[data-type2="Ground"] { box-shadow: 0 0 10px var(--type-ground); }
+.image-container[data-type2="Flying"] { box-shadow: 0 0 10px var(--type-flying); }
+.image-container[data-type2="Psychic"] { box-shadow: 0 0 10px var(--type-psychic); }
+.image-container[data-type2="Bug"] { box-shadow: 0 0 10px var(--type-bug); }
+.image-container[data-type2="Rock"] { box-shadow: 0 0 10px var(--type-rock); }
+.image-container[data-type2="Ghost"] { box-shadow: 0 0 10px var(--type-ghost); }
+.image-container[data-type2="Dragon"] { box-shadow: 0 0 10px var(--type-dragon); }
+.image-container[data-type2="Dark"] { box-shadow: 0 0 10px var(--type-dark); }
+.image-container[data-type2="Steel"] { box-shadow: 0 0 10px var(--type-steel); }
+.image-container[data-type2="Fairy"] { box-shadow: 0 0 10px var(--type-fairy); }
+
+/* Default shadow for no secondary type */
+.image-container[data-type2="None"] {
+    box-shadow: 0 4px 8px var(--type-none);
+}
+

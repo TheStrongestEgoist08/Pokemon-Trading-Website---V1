@@ -1,0 +1,234 @@
+/* Overall Changes */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Main Design*/
+main {
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+
+    flex-wrap: wrap;
+
+    background-color: hsl(0, 0%, 96%);
+    background-image: url("/public/assets/Backgrounds/plain-bg.png");
+
+    padding: 20px 20px;
+}
+
+/* Header Design */
+
+.header-container {
+    width: 100vw;
+
+    /* background-color: white; */
+
+    border-radius: 15px;
+
+    padding: 10px 10px;
+
+    /* box-shadow: 0px 0px 5px gray, 0px 0px 5px gray; */
+}
+
+.header-container > h1 {
+    text-align: center;
+    color: #fff;
+    font-size: 2.5rem;
+    text-shadow: 0 0 4px;
+}
+
+/* Body Container Design */
+.body-container {
+    background-color: transparent;
+
+    width: 43vw;
+    min-height: 80vh;
+
+    margin: 10px;
+    padding: 25px 10px;
+
+    border-radius: 15px;
+
+    display: flex;
+    justify-content: flex-start;
+    align-items: center;
+
+    flex-direction: column;
+
+    box-shadow: 0px 0px 2px gray, 0px 0px 2px gray;
+
+    overflow: scroll;
+    backdrop-filter: blur(3px);
+}
+
+.body-container::-webkit-scrollbar {
+    display: none;
+}
+
+/* Profile Information Design */
+
+.profile-information {
+    display: flex;
+    justify-content: flex-start;
+    align-items: center;
+
+    flex-direction: column;
+
+    width: 100%;
+}
+
+.body-container > .profile-information > .image-container {
+    border: 5px solid #0041a8;
+    border-radius: 50%;
+}
+
+.body-container > .profile-information > .image-container > img {
+    border-radius: 50%;
+}
+
+.body-container > .profile-information > .label-container {
+    margin-top: 15px;
+    margin-bottom: 5px;
+
+    color: #fff;
+}
+
+.body-container > .profile-information > .button-container  {
+    margin-bottom: 15px;
+    display: flex;
+    gap: 10px;
+}
+
+.body-container > .profile-information > .button-container button {
+    border: none;
+    width: 150px;
+    height: 35px;
+
+    color: white;
+    background-color: #0041a8;
+    border-radius: 5px;
+}
+
+.body-container > .profile-information > .button-container button:hover {
+    background-color: #002765;
+}
+
+.body-container > .profile-information > .button-container button:active {
+    transform: scale(0.9);
+}
+
+.body-container > .profile-information > .credentials {
+    padding: 0px 20px;
+
+    width: 100%;
+    height: 30vh;
+}
+
+.body-container > .profile-information > .credentials > .user-information {
+    margin: 20px 0px;
+
+    height: 37.5%;
+
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+}
+
+.body-container > .profile-information > .credentials > .user-information .container {
+    display: flex;
+    flex-wrap: wrap;
+
+    height: 100%;
+    padding: 10px 10px;
+}
+
+.body-container > .profile-information > .credentials > .user-information .container label {
+    color: #fff;
+    margin-bottom: 0;
+}
+
+.body-container > .profile-information > .credentials > .user-information .container input {
+    width: 100%;
+    padding-left: 10px;
+    color: #fff;
+    border-radius: 5px;
+}
+
+/* List of Pokemon Design */
+.body-container > .list-of-pokemon {
+    width: 100%;
+    height: 72vh;
+}
+
+.body-container > .list-of-pokemon > .list-header {
+    padding: 10px 10px;
+}
+
+.body-container > .list-of-pokemon > .list-header h2{
+    text-align: center;
+    color: #fff;
+    font-size: x-large;
+}
+
+.body-container > .list-of-pokemon > .list-body {
+    padding: 10px 0px;
+
+    display: flex;
+    justify-content: space-evenly;
+
+    gap: 20px;
+
+    flex-wrap: wrap;
+}
+
+.body-container > .list-of-pokemon > .list-body > .add-pokemon {
+    background-color: hsl(0, 0%, 96%);
+
+    width: 175px;
+    height: 215px;
+
+    border-radius: 25px;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    box-shadow: 0px 0px 5px gray, 0px 0px 5px gray;
+}
+
+.body-container > .list-of-pokemon > .list-body > .add-pokemon:hover {
+    transform: translateY(-10px);
+    box-shadow: 0px 8px 20px hsla(0, 0%, 0%, 0.2);
+    cursor: pointer;
+}
+
+.body-container > .list-of-pokemon > .list-body > .add-pokemon a {
+    font-size: 5em;
+    text-decoration: none;
+    color: red;
+}
+
+.body-container > .list-of-pokemon > .list-body > a {
+    text-decoration: none;
+    color: black;
+}
+
+.body-container > .list-of-pokemon > .list-body > a > .pokemon_card {
+    width: 175px;
+    height: 215px;
+    border-radius: 25px;
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+    flex-direction: column;
+    color: white;
+}
+
+.body-container > .list-of-pokemon > .list-body > a > .pokemon_card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0px 8px 20px hsla(0, 0%, 0%, 0.2);
+    cursor: pointer;
+}

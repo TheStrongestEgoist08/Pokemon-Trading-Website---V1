@@ -1,0 +1,81 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+
+}
+
+.content-container {
+    flex-direction: column;
+    justify-content:  flex-start;
+}
+
+.content_container {
+    width: 70vw;
+}
+
+main > h1{
+    color: red;
+    text-shadow: 3px 3px 8px tomato;
+}
+
+main {
+    display: block;
+    padding: 20px 30px;
+}
+
+.header {
+    text-align: center;
+    padding: 20px 20px;
+    width: 100%;
+}
+
+.header h1 {
+    color: #fff;
+    font-size: 2.5rem;
+    text-shadow: 0 0 4px;
+}
+
+hr {
+    width: 100%;
+    color: #fff;
+    height: 5px;
+    background-color: #fff;
+}
+
+.user_ranking_container table {
+    width: 100%;
+    border-collapse: collapse;
+    text-align: center;
+    box-shadow: 0 0 5px #333;
+}
+
+.user_ranking_container th, .user_ranking_container td {
+    border: 1px solid #ddd;
+    padding: 10px;
+}
+
+.user_ranking_container th {
+    background-color: #f4f4f4;
+    font-weight: bold;
+}
+
+.user_ranking_container img {
+    width: 50px;
+    height: 50px;
+    border-radius: 50%;
+}
+
+.user_ranking_container tr {
+    background-color: #f9f9f9;
+}
+
+.user_ranking_container tr:hover {
+    background-color: #f1f1f1;
+}
+
+.highlight {
+    background-color: green;
+    font-weight: bold;
+}

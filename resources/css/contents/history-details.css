@@ -1,0 +1,88 @@
+.content-container {
+    border: 2px solid #fff;
+    height: 90vh;
+    width: 90vw;
+    border-radius: 15px;
+    padding: 10px 20px;
+}
+
+.content-container .main-header {
+    text-align: center;
+    margin-top: 10px;
+    display: flex;
+    justify-content: space-between;
+
+}
+
+.main-header .profile {
+    border-radius: 50%;
+    width: 75px;
+    height: 75px;
+    border: 3px solid red;
+}
+
+.content-container .content {
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+    height: 80%;
+    padding: 10px 10px;
+}
+
+.content .inner-container {
+    width: 33%;
+    height: 100%;
+    border-radius: 15px;
+
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+    flex-direction: column;
+}
+
+.inner-container .header {
+    text-align: center;
+}
+
+.inner-container .pokemon {
+    width: 325px;
+    height: 325px;
+}
+
+.inner-container p {
+    text-align: center;
+    line-height: 0.5;
+}
+
+.inner-container #trade {
+    width: 200px;
+    height: 200px;
+}
+
+.buttons {
+    display: flex;
+    flex-direction: row-reverse;
+    padding: 0px 15px;
+}
+
+.buttons .button {
+    width: 150px;
+    height: 40px;
+}
+
+.buttons .button button {
+    width: 100%;
+    height: 100%;
+    background-color: #0041a8;
+    border: none;
+    color: #fff;
+    border-radius: 5px;
+}
+
+.buttons .button button:hover {
+    background-color: #002765;
+}
+
+.buttons .button button:active {
+    transform: scale(0.9);
+}

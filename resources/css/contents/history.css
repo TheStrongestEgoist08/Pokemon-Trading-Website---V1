@@ -1,0 +1,103 @@
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+}
+
+main {
+    display: block;
+    padding: 10px 20px;
+    background-color: #fff;
+}
+
+.header {
+    font-size: x-large;
+    text-align: center;
+    padding: 20px 10px;
+    color: #fff;
+    width: 100%;
+}
+
+.header h1 {
+    text-shadow: 0 0 4px;
+}
+
+.content-container {
+    justify-content: flex-start;
+}
+
+.history-container {
+    background-color: transparent;
+    height: 80vh;
+    overflow: scroll;
+}
+
+.history-container::-webkit-scrollbar {
+    display: none;
+}
+
+.history table {
+    width: 100%;
+    border-collapse: collapse;
+    font-family: Arial, sans-serif;
+    text-align: center;
+    box-shadow: 0 0 5px #333;
+    background-color: #fff;
+}
+
+.history th, .history td {
+    border: 1px solid #ddd;
+    padding: 8px;
+}
+
+.history th {
+    background-color: #f4f4f4;
+    font-weight: bold;
+}
+
+.history img {
+    width: 50px;
+    height: 50px;
+    border-radius: 50%;
+}
+
+.view-btn {
+    padding: 5px 10px;
+    background-color: #0041a8;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+.view-btn:hover {
+    background-color: #002765;
+}
+
+.view-btn:active {
+    transform: scale(0.9);
+}
+
+.content-container {
+    flex-direction: column;
+}
+
+/* message */
+
+.history-message {
+    width: 100vh;
+    height: 80vh;
+    box-shadow: 0 0 8px #fff, 0 0 8px #fff;
+    background-color: transparent;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.history-message p {
+    font-size: 1.50rem;
+    color: #fff;
+}

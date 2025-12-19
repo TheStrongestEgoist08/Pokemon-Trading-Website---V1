@@ -1,0 +1,215 @@
+/* Container Design */
+.container {
+    background-color: transparent;
+
+    width: 40%;
+    height: max-content;
+
+    border-radius: 35px;
+
+    box-shadow: 0 0 8px #fff, 0 0 8px #fff ;
+
+    position: relative;
+
+    padding: 25px;
+
+    backdrop-filter: blur(3px);
+
+    color: #fff;
+
+}
+
+.container .header_container {
+    font-size: 1.0em;
+    font-weight: 500;
+    text-align: center;
+
+    color: #fff;
+    border-bottom: 2px solid #fff;
+    padding: 5px;
+}
+
+
+/* Form Design */
+
+form .input-box {
+    width: 100%;
+    margin-top: 20px;
+}
+
+.input-box label {
+    font-size: 1.0em;
+}
+
+form .input-box input {
+    position: relative;
+
+    height: 50px;
+    width: 100%;
+
+    outline: none;
+
+    border: 1px solid black;
+    border-radius: 6px;
+
+    padding: 0 15px;
+
+    font-size: 1.25em;
+
+    margin-top: 8px;
+}
+
+.input-box input:focus {
+    box-shadow: 0 1px 0 rgb(128, 128, 128);
+}
+
+form .column {
+    display: flex;
+    column-gap: 10px;
+}
+
+form .sex-box {
+    margin-top: 20px;
+}
+
+.sex-box h3 {
+    font-size: 1.35em;
+    font-weight: 400;
+    margin-bottom: 8px;
+}
+
+form :where(.sex-option, .option) {
+    display: flex;
+    align-items: center;
+    column-gap: 50px;
+}
+
+form .option {
+    column-gap: 5px;
+    cursor: pointer;
+}
+
+form :where(.option input, .option label) {
+    cursor: pointer;
+}
+
+.option label {
+    font-size: 1.25rem;
+}
+
+/* Main Design*/
+
+main {
+    min-height: 100vh;
+    max-height: max-content;
+
+    padding: 25px;
+}
+
+/* Link Design */
+
+#login_link > a {
+    text-decoration: none;
+    color: red;
+}
+
+#login_link, #login_link > a {
+    font-size: 1.25rem;
+    font-weight: 500;
+}
+
+/* Button Design */
+
+form button {
+    height: 50px;
+    width: 100%;
+
+    margin-top: 20px;
+
+    border-radius: 6px;
+
+    background-color: #0041a8;
+    color: white;
+
+    font-weight: 400;
+    font-size: 1.25rem;
+
+    border: none;
+}
+
+form button:hover {
+    background-color: #003b97;
+}
+
+form button:active {
+    background-color: #003486;
+}
+
+span {
+    color: #fff;
+}
+
+.login_link > a {
+    text-decoration: none;
+    color: red;
+}
+
+.login_link, .login_link > a {
+    font-size: 1.25rem;
+    font-weight: 500;
+
+    margin-top: 20px;
+
+    text-align: center;
+}
+
+.login_link > a:hover {
+    text-decoration: underline;
+}
+
+.login_link > a:active {
+    text-decoration: underline;
+    color: tomato;
+}
+
+
+#password-container, #re-enter-password-container {
+    position: relative;
+}
+
+#password-container input, #re-enter-password-container input{
+    position: relative;
+    z-index: 0;
+    padding-right: 45px;
+}
+
+.password_icon {
+    position: absolute;
+    width: 35px;
+    height: 35px;
+    top: 35px;
+    right: 10px;
+    cursor: pointer;
+    z-index: 10;
+}
+
+input[type="password"]::-ms-reveal,
+input[type="password"]::-ms-clear,
+input[type="password"]::-webkit-clear-button,
+input[type="password"]::-webkit-reveal-button {
+    display: none;
+}
+
+/* Errors */
+
+.error {
+    color: red;
+    text-align: center;
+    width: 100%;
+    height: max-content;
+    text-align: center;
+}
+
+#passwords {
+    flex-wrap: wrap;
+}

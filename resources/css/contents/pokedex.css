@@ -1,0 +1,452 @@
+* {
+    box-sizing: border-box;
+}
+
+.header {
+    width: 100%;
+    text-align: center;
+}
+.header h1 {
+    color: #fff;
+    margin-top: 15px;
+    font-size: 2.5rem;
+    text-shadow: 0 0 4px;
+}
+
+hr {
+    width: 100%;
+    color: #fff;
+    height: 5px;
+    background-color: #fff;
+}
+
+/* Generation Navigation Design */
+
+.gen_navigation {
+    border-radius: 20px;
+
+    background-color: white;
+
+    padding: 10px 10px;
+
+    width: 95%;
+
+    box-shadow: 3px 3px 5px gray, -3px -3px 5px lightgrey;
+
+    margin: 20px 0;
+}
+
+.gen_navigation ul {
+    margin: 0;
+    padding: 10px 0;
+
+    list-style-type: none;
+
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+}
+
+.gen_navigation ul li {
+    border-radius: 10px;
+
+    padding: 10px 10px;
+
+    background-color: #0041a8;
+}
+
+.gen_navigation ul li a {
+    color: white;
+    text-decoration: none;
+}
+
+.gen_navigation ul li:hover {
+    background-color: #002765;
+}
+
+.gen_navigation ul li:active {
+    transform: scale(0.9);
+}
+
+/* main */
+main {
+    flex-direction: column;
+    gap: 10px;
+    background-color: #87ceeb;
+}
+
+/* Pokemon Card Design */
+.pokemon_card {
+    background-color: white;
+
+    width: 225px;
+    height: 250px;
+
+    margin: 10px 15px;
+
+    padding: 15px 15px;
+
+    border-radius: 20px;
+
+    box-shadow: 3px 3px 5px gray;
+}
+
+.pokemon_card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0px 8px 20px hsla(0, 0%, 0%, 0.2);
+    cursor: pointer;
+}
+
+.image_container {
+    display: flex;
+    justify-content: center;
+}
+
+.details {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    flex-direction: column;
+}
+
+.details p {
+    color: white;
+}
+
+.message_container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    height: 50vh;
+    width: 100%;
+    color: #fff;
+}
+
+.message_container p {
+    font-size: xx-large;
+}
+
+.body {
+    padding: 10px 20px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 100%;
+}
+
+.card_container {
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+
+    align-content: space-evenly;
+
+    flex-wrap: wrap;
+
+    min-height: 50vh;
+    max-height: max-content;
+
+    gap: 30px;
+    width: 95%;
+}
+
+/* Search and Filter Design */
+.search_or_filter {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+    width: 70%;
+
+    padding: 15px;
+}
+
+.pokemon_search,
+.pokemon_filter {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.pokemon_search form,
+.pokemon_filter form {
+    display: flex;
+    align-items: center;
+}
+
+label {
+    font-weight: bold;
+    color: #fff;
+}
+
+input[type="text"] {
+    padding: 8px;
+    border: 1px solid #ddd;
+    border-radius: 4px;
+    outline: none;
+    transition: border-color 0.3s;
+}
+
+input[type="text"]:focus {
+    border-color: red;
+}
+
+button {
+    padding: 8px 12px;
+    color: #fff;
+    background-color: #0041a8;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    transition: background-color 0.3s;
+}
+
+button:hover {
+    background-color: #002765;
+}
+
+button:active {
+    transform: scale(0.9);
+}
+
+select {
+    padding: 8px;
+    border: 1px solid #ddd;
+    border-radius: 4px;
+    background-color: #fff;
+    cursor: pointer;
+    font-size: 14px;
+}
+
+select:focus {
+    border-color: red;
+}
+
+input[type="radio"] {
+    margin-left: 5px;
+    margin-right: 3px;
+}
+
+button[type="submit"],
+button[type="reset"] {
+    margin-left: 5px;
+}
+
+/* Modal design */
+
+.pokemon-modal {
+    display: none;
+
+    position: fixed;
+
+    z-index: 1000;
+
+    padding-top: 100px;
+
+    left: 0;
+    top: 0;
+
+    width: 100%;
+    height: 100%;
+
+    overflow: auto;
+
+    background-color: rgba(0,0,0,0.5);
+
+}
+
+.pokemon-modal-content {
+    background-color: #fefefe;
+
+    margin: auto;
+
+    padding: 20px;
+
+    border: 1px solid #888;
+
+    width: 80%;
+    max-width: 1100px;
+    max-height: 650px;
+
+    border-radius: 20px;
+
+    text-align: center;
+
+    position: fixed;
+
+    top: 50%;
+    left: 50%;
+
+    transform: translate(-50%, -50%);
+
+    overflow-y: auto;
+    -ms-overflow-style: none;
+    scrollbar-width: none;
+}
+
+.pokemon-modal-body {
+    display: flex;
+    justify-content: space-evenly;
+
+    padding: 10px;
+
+    gap: 45px;
+
+    flex-wrap: wrap;
+}
+
+.information {
+    width: 45%;
+}
+
+#pokemon-modal-type1, #pokemon-modal-type2 {
+    padding: 10px 10px;
+    color: white;
+
+    width: 100px;
+    height: 25px;
+
+    border-radius: 15px;
+}
+
+.pokemon-close {
+    color: #aaa;
+
+    float: right;
+
+    font-size: 28px;
+
+    font-weight: bold;
+
+    cursor: pointer;
+
+    position: sticky;
+
+    top: 1px;
+    right: 18px;
+}
+
+.pokemon-close:hover, .pokemon-close:focus {
+    color: black;
+}
+
+
+/* Stats Design */
+
+.stats {
+    display: flex;
+    justify-content: center;
+
+    flex-direction: column;
+
+    width: 45%;
+
+    padding: 0 10px;
+}
+
+.stat {
+    display: flex;
+    justify-content: flex-start;
+
+    flex-wrap: wrap;
+
+    position: relative;
+}
+
+.score {
+    position: absolute;
+    right: 5px;
+}
+
+
+.stat-bar {
+    width: 100%;
+
+    background-color: #e0e0e0;
+
+    border-radius: 5px;
+
+    overflow: hidden;
+
+    margin-bottom: 5px;
+}
+
+.stat-score {
+    height: 10px;
+
+    border-radius: 5px;
+
+    background-color: #4CAF50;
+
+    text-align: center;
+
+    color: white;
+
+    font-size: 10px;
+
+    width: 0;
+
+    transition: width 1s ease-in-out;
+}
+
+/* Evolution Design */
+
+.evolution {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 10px;
+    width: 100%;
+}
+
+.evolution-container {
+    display: flex;
+    align-items: center;
+    gap: 25px;
+}
+
+.evolution-entry {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.evolution-arrow {
+    font-size: 24px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin: 0 5px;
+}
+
+/* Possible Moves and Abilities Design */
+.possible-moves, .possible-abilities {
+    width: 85%;
+    height: max-content;
+
+    background-color: #fff;
+    padding: 15px 20px;
+    border-radius: 10px;
+
+    box-shadow: 0 0 5px #333, 0 0 5px #333;
+}
+
+.abilities, .moves {
+    display: flex;
+    flex-direction: row;
+    justify-content: flex-start;
+    align-items: center;
+
+    gap: 15px;
+    flex-wrap: wrap;
+}
+
+.move, .ability {
+    color: #fff;
+    padding: 10px 10px;
+    min-width: 150px;
+    max-width: max-content;
+    border-radius: 7px;
+}

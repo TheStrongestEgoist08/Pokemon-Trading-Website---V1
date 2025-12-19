@@ -1,0 +1,111 @@
+/* Form Design */
+form {
+    width: 80%;
+    height: 80%;
+
+    background-color: transparent;
+
+    padding: 30px 30px;
+
+    display: flex;
+    justify-content: space-evenly;
+    gap: 10px;
+
+    flex-wrap: wrap;
+
+    border: 1px solid #fff;
+    border-radius: 5px;
+}
+
+/* containers design */
+.pokemon-details, .abilities, .moves, .buttons {
+    padding: 20px 20px;
+}
+
+.pokemon-details, .abilities, .moves {
+    width: 30%;
+
+    background-color: #00317b;
+    color: #fff;
+}
+
+/* Pokemon Details*/
+.pokemon-details {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+}
+
+.pokemon-details .content {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+
+    flex-direction: column;
+}
+
+.pokemon-details .content input[type="number"] {
+    width: 90%;
+}
+
+/* Abilities */
+.abilities {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    gap: 10px;
+
+    flex-direction: column;
+}
+
+.abilities .content {
+    width: 100%;
+}
+
+/* Moves */
+.moves {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    gap: 10px;
+
+    flex-direction: column;
+}
+
+.moves .content {
+    width: 100%;
+}
+
+/* button design */
+.buttons {
+    width: 96%;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+}
+
+.buttons .button {
+    width: 200px;
+}
+
+.buttons .button button {
+    width: 100%;
+    padding: 10px;
+    background-color: #0041a8;
+    border: none;
+    border-radius: 5px;
+}
+
+.buttons .button button:hover {
+    background-color: #002765;
+}
+
+.buttons .button button:hover {
+    transform: scale(0.9);
+}

@@ -1,0 +1,361 @@
+/* Overall Design */
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+/* Container Design */
+.container {
+    background-color: transparent;
+    padding: 20px 20px;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    width: 100%;
+    height: 100%;
+    color: #fff;
+    box-shadow: 0 0 8px #fff, 0 0 8px #fff;
+    border-radius: 5px;
+}
+
+.container .header {
+    text-align: center;
+    background-color: #0041a8;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+    width: 100%;
+    margin-bottom: 10px;
+}
+
+.container .content-container {
+    background-color: #0041a8;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+    padding: 20px 20px;
+    width: 1280px;
+    height: max-content;
+    margin-bottom: 10px;
+    gap: 10px;
+}
+
+/* Pokemon Details Design*/
+#pokemon-details {
+    padding: 20px 20px;
+}
+
+#pokemon-details .header-details {
+    padding: 5px 10px;
+}
+
+#pokemon-details .pokemon-content {
+    padding: 5px 5px;
+    display: flex;
+    gap: 5px;
+}
+
+#pokemon-details .pokemon-content .content {
+    width: 50%;
+}
+
+#pokemon-details .pokemon-content #main-details .details {
+    padding: 5px 10px;
+}
+
+#main-details #main {
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+    padding: 5px 5px;
+}
+
+#main-details #sub {
+    padding: 5px 5px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    gap: 10px;
+}
+
+#pokemon-details .pokemon-content .content .details .image-container {
+    width: max-content;
+    height: max-content;
+    border-radius: 15px;
+    padding: 5px 10px;
+}
+
+#pokemon-details .pokemon-content .content .details .image-container img {
+    width: 250px;
+    height: 250px;
+}
+
+#pokemon-details .pokemon-content .content .details .type-container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    width: 50%;
+}
+
+#pokemon-details .pokemon-content .content .details .type-container p {
+    font-size: larger;
+    font-weight: 500;
+}
+
+#pokemon-details .pokemon-content .content .details p {
+    font-size: large;
+    font-weight: 400;
+    min-width: 125px;
+    max-width: max-content;
+    text-align: center;
+}
+
+
+#pokemon-details .pokemon-content .content .moves-container {
+    width: 50%;
+}
+
+#pokemon-details .pokemon-content .content .moves-container .move-header {
+    text-align: center;
+}
+
+#pokemon-details .pokemon-content .content .moves-container .moves {
+    text-align: center;
+    height: 88.5%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    gap: 15px;
+}
+
+#pokemon-details .pokemon-content .content .abilities-container {
+    width: 50%;
+}
+
+#pokemon-details .pokemon-content .content .abilities-container .ability-header {
+    text-align: center;
+}
+
+#pokemon-details .pokemon-content .content .abilities-container .abilities{
+    text-align: center;
+    height: 88.5%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    gap: 15px;
+}
+
+#pokemon-details .pokemon-content .content .description-container {
+    width: 100%;
+}
+
+#pokemon-details .pokemon-content .content .description-container .description-header {
+    text-align: center;
+}
+
+#pokemon-details .pokemon-content .content .description-container .description {
+    text-align: center;
+    padding: 5px 10px;
+    height: 80%;
+}
+
+#sub-details {
+    display: flex;
+    flex-wrap: wrap;
+}
+
+/* Pokemon Stats Design */
+.stats {
+    display: flex;
+    justify-content: center;
+
+    flex-direction: column;
+
+    width: 45%;
+
+    padding: 0 10px;
+}
+
+.stat {
+    display: flex;
+    justify-content: flex-start;
+
+    flex-wrap: wrap;
+
+    position: relative;
+}
+
+.score {
+    position: absolute;
+    right: 5px;
+}
+
+
+.stat-bar {
+    width: 100%;
+
+    background-color: #e0e0e0;
+
+    border-radius: 5px;
+
+    overflow: hidden;
+
+    margin-bottom: 5px;
+}
+
+.stat-score {
+    height: 10px;
+
+    border-radius: 5px;
+
+    background-color: #4CAF50;
+
+    text-align: center;
+
+    color: white;
+
+    font-size: 10px;
+
+    width: 0;
+
+    transition: width 1s ease-in-out;
+}
+
+/* Requested Pokemon Design */
+#requested-pokemon {
+    padding: 5px 10px;
+}
+
+.request-header {
+    padding: 5px 10px;
+}
+
+.request-content {
+    padding: 5px 10px;
+}
+
+#main_details {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 15px;
+    padding: 10px 20px;
+}
+
+#main_details .image-container {
+    width: max-content;
+    height: max-content;
+    border-radius: 15px;
+    padding: 5px 10px;
+}
+
+#main_details .image-container img {
+    width: 250px;
+    height: 250px;
+}
+
+#main_details .type-container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    width: 250px;
+    height: 250px;
+}
+
+#main_details .type-container p {
+    width: max-content;
+    font-size: larger;
+    font-weight: 500;
+}
+
+#sub_details {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    padding: 10px 20px;
+}
+
+#sub_details p {
+    width: max-content;
+    text-align: center;
+    padding: 5px 10px;
+}
+
+/* Buttons Design */
+.buttons {
+    width: 100%;
+    display: flex;
+    justify-content: flex-end;
+    align-items: center;
+    gap: 15px;
+    padding: 10px 0px;
+}
+
+.buttons .button {
+    width: 150px;
+    height: 35px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.buttons .button a {
+    width: 100%;
+    height: 100%;
+}
+
+.buttons .button a button {
+    width: 100%;
+    height: 100%;
+    border: none;
+    color: white;
+    background-color: #0041a8;
+    border-radius: 5px;
+}
+
+.buttons .button a button:hover {
+    background-color: #002765;
+}
+
+.buttons .button a button:active {
+    transform: scale(0.9);
+}
+
+.buttons .button form button {
+    background-color: #0041a8;
+    width: 150px;
+    height: 35px;
+    border: none;
+    color: #fff;
+    border-radius: 5px;
+}
+
+/* Color, Moves, Ability Design */
+.color, .move, .ability {
+    padding: 5px 10px;
+    color: white;
+    border-radius: 5px;
+    width: 150px;
+    height: 50px;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.color {
+    font-size: large;
+}
+
+.move {
+    font-size: large;
+}
+
+.ability {
+    font-size: large;
+}

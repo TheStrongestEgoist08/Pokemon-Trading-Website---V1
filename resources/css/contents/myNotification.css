@@ -1,0 +1,24 @@
+#sentPokemon {
+    padding: 0 10px;
+    overflow: scroll;
+
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+
+    background-color: #12596f38;
+    border-radius: 5px;
+    box-shadow:  0 0 8px #333, 0 0 8px #fff;
+    width: 900px;
+    height: 60vh;
+    color: #fff;
+}
+
+#sentPokemon::-webkit-scrollbar {
+    display: none;
+}
+
+#message {
+    width: 900px;
+    height: 60vh;
+}
